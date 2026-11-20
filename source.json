@@ -1,6 +1,16 @@
 {
   "owner": "astral-sh",
   "repo": "setup-uv",
-  "version": "",
-  "url": "https://github.com/astral-sh/setup-uv"
+  "version": "v10.4.0",
+  "commit_sha": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
+  "url": "https://github.com/astral-sh/setup-uv",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/astral-sh/setup-uv/v10.4.0/sha256-f7bcd82f96bf55d1310820fd2fb6222ed1a1b2b20ccb428ddb86bd748e7eba0c.tar.gz",
+    "sha256": "f7bcd82f96bf55d1310820fd2fb6222ed1a1b2b20ccb428ddb86bd748e7eba0c",
+    "size_bytes": 2050703
+  }
 }
