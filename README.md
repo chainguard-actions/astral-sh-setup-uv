@@ -30,7 +30,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v7.6 | [`v7.6`](https://github.com/chainguard-actions/astral-sh-setup-uv/tree/v7.6) | [`37802ad`](https://github.com/astral-sh/setup-uv/commit/37802adc94f370d6bfd71619e3f0bf239e1f3b78) | — |
 | v7.6.0 | [`v7.6.0`](https://github.com/chainguard-actions/astral-sh-setup-uv/tree/v7.6.0) | [`37802ad`](https://github.com/astral-sh/setup-uv/commit/37802adc94f370d6bfd71619e3f0bf239e1f3b78) | — |
 | v8.0.0 | [`v8.0.0`](https://github.com/chainguard-actions/astral-sh-setup-uv/tree/v8.0.0) | [`cec2083`](https://github.com/astral-sh/setup-uv/commit/cec208311dfd045dd5311c1add060b2062131d57) | — |
-| v8.1.0 | [`v8.1.0`](https://github.com/chainguard-actions/astral-sh-setup-uv/tree/v8.1.0) | [`0880764`](https://github.com/astral-sh/setup-uv/commit/08807647e7069bb48b6ef5acd8ec9567f424441b) | — |
+| v8.1.0 | [`v8.1.0`](https://github.com/chainguard-actions/astral-sh-setup-uv/tree/v8.1.0) | [`0880764`](https://github.com/astral-sh/setup-uv/commit/08807647e7069bb48b6ef5acd8ec9567f424441b) | [`HARDENING.md`](https://github.com/chainguard-actions/astral-sh-setup-uv/blob/v8.1.0/HARDENING.md) |
 | v8.2.0 | [`v8.2.0`](https://github.com/chainguard-actions/astral-sh-setup-uv/tree/v8.2.0) | [`fac544c`](https://github.com/astral-sh/setup-uv/commit/fac544c07dec837d0ccb6301d7b5580bf5edae39) | — |
 | v8.3.0 | [`v8.3.0`](https://github.com/chainguard-actions/astral-sh-setup-uv/tree/v8.3.0) | [`d31148d`](https://github.com/astral-sh/setup-uv/commit/d31148d669074a8d0a63714ba94f3201e7020bc3) | — |
 | v8.3.1 | [`v8.3.1`](https://github.com/chainguard-actions/astral-sh-setup-uv/tree/v8.3.1) | [`f98e069`](https://github.com/astral-sh/setup-uv/commit/f98e06938123ccabd21905ea5d0069192241f9f1) | — |
